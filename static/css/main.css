@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('../bg-img.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.content {
+    max-width: 800px;
+    margin: 0 auto 0 120px;
+    padding: 45px 70px 30px 0;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+h4 {
+    text-align: center;
+    color: #555;
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+table, td, th {
+    border: none;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin-top: 90px;
+    margin-left: 0;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px 10px;
+    text-align: center;
+}
+
+th {
+    background: #10a6ec;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+td {
+    color: #444;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: #f8f9fa;
+}
+
+td a {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: inline-block;
+    margin: 0 3px;
+}
+
+td a[href*="delete"] {
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+}
+
+td a[href*="delete"]:hover {
+    background: #e74c3c;
+    color: white;
+}
+
+td a[href*="update"] {
+    color: #10a6ec;
+    border: 1px solid #10a6ec;
+}
+
+td a[href*="update"]:hover {
+    background: #10a6ec;
+    color: white;
+}
+
+form {
+    text-align: left;
+    margin-top: 23px;
+    padding: 20px 70px 30px 0;
+}
+
+form input[type="text"] {
+    margin: 6px;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    width: 60%;
+    transition: border-color 0.3s ease;
+    outline: none;
+}
+
+form input[type="text"]:focus {
+    border-color: #10a6ec;
+}
+
+form input[type="submit"] {
+    margin: 6px;
+    padding: 12px 30px;
+    background: #10a6ec;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(16, 166, 236, 0.3);
+}
+
+form input[type="submit"]:hover {
+    background: #0d8ecf;
+    box-shadow: 0 4px 8px rgba(16, 166, 236, 0.4);
+    transform: translateY(-1px);
+}
+
+form input[type="submit"]:active {
+    transform: translateY(0);
+}
