@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  web:
+    build: . # build img from Dockerfile in current directory
+    ports:
+      - "5000:5000" 
+    environment:
+      - DATABASE_URL=postgresql://flask_user:flask_password@db:5432/flask_db
+      #connection string : user:pass@hostname:port/database
+
+    depends_on:
+      - db  #start db before starting flask app
+    volumes:
+      - .:/app  #sync ur code changes without rebuilding the image
+
+  db:
+    image: postgres:15   #downloads
+    environment:
+      - POSTGRES_USER=flask_user   #create this user
+      - POSTGRES_PASSWORD=flask_password  #create this pass
+      - POSTGRES_DB=flask_db   #create this db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data  #saves db here
+    ports:
+      - "5432:5432"  # postgreSQL port (optional)
+
+volumes:
+  postgres_data:  #named volume persists even if containers deleted 
