@@ -1,0 +1,25 @@
+name: Flask CI/CD
+
+on:   #when should this run
+  push:
+    branches: [main, master]
+
+#jobs
+jobs:
+  test:
+    name: test my-app
+    runs-on: ubuntu-latest
+    steps:
+      - name: get code
+        uses: actions/checkout@v4
+      - name: install python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: install dependencies
+        run: |
+          pip install -r requirements.txt
+      - name: run tests
+        run: |
+          python -c "from app import app; print('app works')"
+
